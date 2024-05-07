@@ -21,6 +21,7 @@ TasteBuds was conceptualized to transform how people interact with food and each
 
 ## Frontend
 
+
 ## Backend
 
 ## Authentication
@@ -28,6 +29,21 @@ TasteBuds was conceptualized to transform how people interact with food and each
 ## Database
 
 ## Cloud Functions
+These functions are critical for providing dynamic, serverless backend capabilities that enhance the app's performance and user experience by handling operations related to ratings and recipe management.These serverless functions enhance the app's performance by handling data operations externally.
+
+### 1. calculateAverageRating Function
+
+The calculateAverageRating function is triggered via an HTTP GET request and is responsible for calculating the average user rating from data stored in Firebase Realtime Database. The function retrieves all user data, calculates the average rating if any are found, and returns this value in a JSON response.
+
+###  getTopRecipes Function
+
+Activated by an HTTP GET request, the getTopRecipes function fetches the top three recipes that match the specified criteria provided through query parameters (cuisine, dietary, and meal type). This function checks that at least one parameter is supplied and queries the Firebase database to filter and return up to three recipes that meet the criteria.
+
+###  getRandomRecipes Function
+
+The getRandomRecipes function is designed to offer users three randomly chosen recipes, contributing to a diverse culinary exploration experience. Triggered via an HTTP request, it accesses the recipe data stored in Firebase, uses a helper function called getRandomItems to select three random recipes, and returns these in a JSON format.
+
+These cloud functions are integral to the operational efficiency of the TasteBuds app, handling key tasks that enhance user interaction and satisfaction by providing timely and relevant data. They ensure that the app remains scalable and responsive, by offloading data processing to the serverless environment of Firebase Functions.
 
 ## External Web APIs
 
