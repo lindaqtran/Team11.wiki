@@ -11,7 +11,7 @@
 7. [Database](#database)
 8. [Cloud Functions](#cloud-functions)
 9. [External Web APIs](#web-api)
-10 [FAQ](#FAQ)
+10 [FAQ](#faq)
 
 ### Introduction 
 
