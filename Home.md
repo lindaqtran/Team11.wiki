@@ -13,5 +13,24 @@
 9. [External Web APIs](#web-api)
 10. [FAQ](#faq)
 
-### Introduction 
+## Introduction
+
+## Getting Started
+
+## Full-Stack Architecture
+
+## Frontend
+
+## Backend
+
+## Authentication
+
+## Database
+
+## Cloud Functions
+
+## External Web APIs
+
+## FAQ
+ 
 
