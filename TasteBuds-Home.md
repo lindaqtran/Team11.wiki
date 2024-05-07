@@ -20,11 +20,14 @@ TasteBuds was conceptualized to transform how people interact with food and each
 ## Full-Stack Architecture
 
 ## Frontend
+In the development of the TasteBuds app, Thunkable serves as the primary tool for designing and building the frontend interface. Thunkable is a powerful drag-and-drop app builder that allows developers and designers to create fully functional mobile applications for both Android and iOS without writing traditional code. This platform was chosen for its versatility, ease of use, and the ability to rapidly prototype and iterate on design ideas within a short timeframe. 
 
 
 ## Backend
 
 ## Authentication
+
+Firebase Authentication provides a complete identity solution for the TasteBuds app, supporting user authentication and account management. This service was chosen for its robustness, ease of integration, and the comprehensive set of identity solutions it offers, including email and password authentication. Users can create an account using their email addresses. Firebase Authentication handles all aspects of user management, including password storage, account verification emails, and secure authentication.
 
 ## Database
 
