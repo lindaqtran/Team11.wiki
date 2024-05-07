@@ -36,7 +36,7 @@ These functions are critical for providing dynamic, serverless backend capabilit
 
 ### a. calculateAverageRating Function
 
-The calculateAverageRating function is triggered via an HTTP GET request and is responsible for calculating the average user rating from data stored in Firebase Realtime Database. The function retrieves all user data, calculates the average rating if any are found, and returns this value in a JSON response.
+The calculateAverageRating function is responsible for calculating the average user rating from data stored in Firebase Realtime Database. The function retrieves all user data, calculates the average rating if any are found, and returns this value in a JSON response.
 
 ### b. getTopRecipes Function
 
@@ -44,7 +44,7 @@ The getTopRecipes function fetches the top three recipes that match the specifie
 
 ### c. getRandomRecipes Function
 
-The getRandomRecipes function is designed to offer users three randomly chosen recipes, contributing to a diverse culinary exploration experience. Triggered via an HTTP request, it accesses the recipe data stored in Firebase, uses a helper function called getRandomItems to select three random recipes, and returns these in a JSON format.
+The getRandomRecipes function is designed to offer users three randomly chosen recipes, contributing to a diverse culinary exploration experience. It accesses the recipe data stored in Firebase, uses a helper function called getRandomItems to select three random recipes, and returns these in a JSON format.
 
 These cloud functions are integral to the operational efficiency of the TasteBuds app, handling key tasks that enhance user interaction and satisfaction by providing timely and relevant data. They ensure that the app remains scalable and responsive, by offloading data processing to the serverless environment of Firebase Functions.
 
