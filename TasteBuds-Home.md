@@ -37,7 +37,7 @@ The calculateAverageRating function is triggered via an HTTP GET request and is 
 
 ### b. getTopRecipes Function
 
-Activated by an HTTP GET request, the getTopRecipes function fetches the top three recipes that match the specified criteria provided through query parameters (cuisine, dietary, and meal type). This function checks that at least one parameter is supplied and queries the Firebase database to filter and return up to three recipes that meet the criteria.
+The getTopRecipes function fetches the top three recipes that match the specified criteria provided through query parameters (cuisine, dietary, and meal type). This function checks that at least one parameter is supplied and queries the Firebase database to filter and return up to three recipes that meet the criteria.
 
 ### c. getRandomRecipes Function
 
