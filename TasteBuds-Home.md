@@ -21,11 +21,22 @@ TasteBuds was conceptualized to transform how people interact with food and each
 ![Screenshot 7](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Backend.png?raw=true)
 
 ## App Screens
+Login/Sign-up Page
 ![Screenshot 8](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic1.png?raw=true)
+
+Recipe Finder Based on Preferences or Find Random 
 ![Screenshot 9](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic2.png?raw=true)
+
+Setting User Preferences
 ![Screenshot 10](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic3.png?raw=true)
+
+Display Screen
 ![Screenshot 11](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic4.png?raw=true)
+
+Profile Screen
 ![Screenshot 12](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic5.png?raw=true)
+
+Sign Out Screen
 ![Screenshot 13](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic6.png?raw=true)
 
 ## Frontend
