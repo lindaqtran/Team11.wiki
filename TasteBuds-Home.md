@@ -42,14 +42,14 @@ Firebase Authentication provides a complete identity solution for the TasteBuds 
 ## API 
 For our app, we have a Google Spreadsheet that acts as a placeholder for our API which is our backend recipe database. The Link to Our API is: [API](https://docs.google.com/spreadsheets/d/133gcqRnmCzuB_xEfhkDVuUE73sGHSK37wRT3wz8RO9A/edit#gid=0). Our API contains: 'Title', 'Cuisine', 'Diet Type', 'Ingredients', 'Instructions', 'Meal', 'Picture', and 'Time'. 
 
-- Title: This column contains the name of each recipe. It’s used to identify the dish and is usually the first thing users will look for when browsing recipes.
+- **Title:** This column contains the name of each recipe. It’s used to identify the dish and is usually the first thing users will look for when browsing recipes.
 Cuisine: This column specifies the cultural or regional origin of the recipe, such as Italian, Mexican, Chinese, etc. It helps users find recipes based on their cultural preferences or culinary curiosity.
-- Diet Type: This field indicates if the recipe caters to any specific dietary restrictions or preferences, such as vegetarian, vegan, gluten-free, keto, etc. This information is crucial for users with dietary needs.
-- Ingredients: This column lists all the necessary ingredients used in the recipe. It’s typically detailed, including quantities and sometimes alternatives for certain ingredients.
-- Instructions: This includes step-by-step directions on how to prepare the recipe. The instructions are detailed to guide someone through the cooking process, ensuring clarity and ease of cooking.
-- Meal: This category specifies the type of meal the recipe is suited for, such as breakfast, lunch, dinner, or snack. It helps users plan their meals appropriately.
-- Picture: This column likely contains links to images of the finished dish. Visuals are important in cooking as they provide a reference for what the final product should look like and can be very appealing to users.
-- Time: This column states the total time required to prepare and cook the recipe, which is essential for users to know when planning their cooking activities.
+- **Diet Type:** This field indicates if the recipe caters to any specific dietary restrictions or preferences, such as vegetarian, vegan, gluten-free, keto, etc. This information is crucial for users with dietary needs.
+- **Ingredients:** This column lists all the necessary ingredients used in the recipe. It’s typically detailed, including quantities and sometimes alternatives for certain ingredients.
+- **Instructions:** This includes step-by-step directions on how to prepare the recipe. The instructions are detailed to guide someone through the cooking process, ensuring clarity and ease of cooking.
+- **Meal:** This category specifies the type of meal the recipe is suited for, such as breakfast, lunch, dinner, or snack. It helps users plan their meals appropriately.
+- **Picture:** This column likely contains links to images of the finished dish. Visuals are important in cooking as they provide a reference for what the final product should look like and can be very appealing to users.
+- **Time:** This column states the total time required to prepare and cook the recipe, which is essential for users to know when planning their cooking activities.
 
 ## Cloud Functions
 These functions are critical for providing dynamic, serverless backend capabilities that enhance the app's performance and user experience by handling operations related to ratings and recipe management.These serverless functions enhance the app's performance by handling data operations externally.
