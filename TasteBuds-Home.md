@@ -19,7 +19,6 @@ TasteBuds was conceptualized to transform how people interact with food and each
 ## Full-Stack Diagram
 ![Screenshot 7](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Backend.png?raw=true)
 
-
 ## Frontend
 In the development of the TasteBuds app, Thunkable serves as the primary tool for designing and building the frontend interface. Thunkable is a powerful drag-and-drop app builder that allows developers and designers to create fully functional mobile applications for both Android and iOS without writing traditional code. This platform was chosen for its versatility, ease of use, and the ability to rapidly prototype and iterate on design ideas within a short timeframe. 
 
