@@ -9,8 +9,7 @@
 5. [Authentication](#authentication)
 6. [Database](#database)
 7. [Cloud Functions](#cloud-functions)
-8. [External Web APIs](#web-api)
-9. [FAQ](#faq)
+8. [FAQ](#faq)
 
 ## Introduction
 In the dynamic world of culinary exploration and sharing, challenges such as disconnected experiences and a lack of interactive platforms often hinder food enthusiasts from truly engaging with like-minded individuals. TasteBuds is an innovative app designed to bridge this gap by fostering a connected and interactive culinary community. It provides a robust platform where users can not only share and discover recipes but also connect directly with other food lovers, offering feedback and exchanging culinary tips.
@@ -48,7 +47,6 @@ The getRandomRecipes function is designed to offer users three randomly chosen r
 
 These cloud functions are integral to the operational efficiency of the TasteBuds app, handling key tasks that enhance user interaction and satisfaction by providing timely and relevant data. They ensure that the app remains scalable and responsive, by offloading data processing to the serverless environment of Firebase Functions.
 
-## External Web APIs
 
 ## FAQ
  
