@@ -3,6 +3,7 @@
 
 ## Table of Contents
 1. [Introduction](#introduction)
+2. [Full-Stack Diagram](#fullstack)
 2. [Frontend](#front-end)
 3. [Backend](#backend)
 4. [Authentication](#authentication)
