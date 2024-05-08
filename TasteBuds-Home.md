@@ -16,6 +16,10 @@ In the dynamic world of culinary exploration and sharing, challenges such as dis
 
 TasteBuds was conceptualized to transform how people interact with food and each other digitally. Launched by a team passionate about food and community, the app quickly evolved into a comprehensive culinary platform. It combines user-generated content with advanced search functionality to cater to diverse dietary preferences and culinary skills, from amateur cooks to professional chefs. Today, TasteBuds stands as a testament to culinary innovation, enabling millions of users to share their love for food and cooking, contributing to a richer, more connected global food culture. The platform's growth and evolution continue to be driven by its community, making it a staple for culinary enthusiasts around the world.
 
+## Full-Stack Diagram
+![Screenshot 7](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Backend.png?raw=true)
+
+
 ## Frontend
 In the development of the TasteBuds app, Thunkable serves as the primary tool for designing and building the frontend interface. Thunkable is a powerful drag-and-drop app builder that allows developers and designers to create fully functional mobile applications for both Android and iOS without writing traditional code. This platform was chosen for its versatility, ease of use, and the ability to rapidly prototype and iterate on design ideas within a short timeframe. 
 
