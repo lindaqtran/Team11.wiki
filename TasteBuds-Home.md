@@ -4,12 +4,13 @@
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Full-Stack Diagram](#fullstack)
-2. [Frontend](#front-end)
-3. [Backend](#backend)
-4. [Authentication](#authentication)
-5. [Database](#database)
-6. [Cloud Functions](#cloud-functions)
-7. [FAQ](#faq)
+3. [App Screens](#App-screens)
+4. [Frontend](#front-end)
+5. [Backend](#backend)
+6. [Authentication](#authentication)
+7. [Database](#database)
+8. [Cloud Functions](#cloud-functions)
+9. [FAQ](#faq)
 
 ## Introduction
 In the dynamic world of culinary exploration and sharing, challenges such as disconnected experiences and a lack of interactive platforms often hinder food enthusiasts from truly engaging with like-minded individuals. TasteBuds is an innovative app designed to bridge this gap by fostering a connected and interactive culinary community. It provides a robust platform where users can not only share and discover recipes but also connect directly with other food lovers, offering feedback and exchanging culinary tips.
@@ -18,6 +19,14 @@ TasteBuds was conceptualized to transform how people interact with food and each
 
 ## Full-Stack Diagram
 ![Screenshot 7](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Backend.png?raw=true)
+
+## App Screens
+![Screenshot 8](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic1.png?raw=true)
+![Screenshot 9](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic2.png?raw=true)
+![Screenshot 10](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic3.png?raw=true)
+![Screenshot 11](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic4.png?raw=true)
+![Screenshot 12](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic5.png?raw=true)
+![Screenshot 13](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/Pic6.png?raw=true)
 
 ## Frontend
 In the development of the TasteBuds app, Thunkable serves as the primary tool for designing and building the frontend interface. Thunkable is a powerful drag-and-drop app builder that allows developers and designers to create fully functional mobile applications for both Android and iOS without writing traditional code. This platform was chosen for its versatility, ease of use, and the ability to rapidly prototype and iterate on design ideas within a short timeframe. 
