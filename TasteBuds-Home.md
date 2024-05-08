@@ -21,7 +21,19 @@ In the development of the TasteBuds app, Thunkable serves as the primary tool fo
 Our web version of the app: https://lindaqtran.github.io/Team11/
 
 ## Backend
-For the backend, we 
+
+![Screenshot 1](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/1.png?raw=true)
+
+![Screenshot 2](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/2.png?raw=true)
+
+![Screenshot 3](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/3.png?raw=true)
+
+![Screenshot 4](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/4.png?raw=true)
+
+![Screenshot 5](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/5.png?raw=true)
+
+![Screenshot 6](https://github.com/lindaqtran/Team11/blob/main/ImageFolder/6.png?raw=true)
+
 
 ## Authentication
 
